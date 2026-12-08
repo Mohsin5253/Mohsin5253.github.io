@@ -528,7 +528,7 @@ strong { font-weight: 600; }
 .swatch { display: inline-block; flex: none; width: 10px; height: 10px; border-radius: 3px; }
 .swatch[data-cat="ml"], .swatch[data-series="1"], .areas__seg[data-cat="ml"] { background: var(--series-1); }
 .swatch[data-cat="llm"], .swatch[data-series="2"], .areas__seg[data-cat="llm"] { background: var(--series-2); }
-.swatch[data-cat="av"], .swatch[data-series="3"], .areas__seg[data-cat="av"] { background: var(--series-3); }
+.swatch[data-cat="app"], .swatch[data-series="3"], .areas__seg[data-cat="app"] { background: var(--series-3); }
 .swatch--fill { border-radius: 50%; background: var(--muted); }
 .swatch--ring { border-radius: 50%; border: 2px solid var(--muted); }
 
