@@ -42,7 +42,7 @@ const PROJECTS = [
     kicker: 'Spending forecasts and finance tracking',
     cat: 'ml',
     featured: true,
-    badge: 'Live in production',
+    badge: 'Built at Tericsoft · Live',
     metric: { value: '14', label: 'forecasting algorithms compete on your own spending history' },
     summary: 'A personal finance tracker for India that imports bank statements, categorizes spending locally and forecasts what you will spend next.',
     pipeline: ['Statements and notifications', 'Normalize', 'Categorize', 'Deduplicate', 'Forecast'],
